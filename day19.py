@@ -24,4 +24,4 @@ def find_large_rooms(rooms, limit):
 
 
 result = find_large_rooms(rooms, 25)
-print(result)  X
+print(result) 
